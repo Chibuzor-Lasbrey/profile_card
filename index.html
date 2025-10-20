@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="EN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    </head>
+    <body>
+       <article><div data-testID = 'est-profile-card'>
+            <div data-testid="test-user-name">
+                
+                    <figure><img src="images/avatar.jpeg" data-testid="test-user-avatar" alt="avatar" width="300" height="300"></figure>
+                <h1>Chibuzor Lasbrey Onumajuru</h1>
+                <p data-testid="test-user-bio">
+                    My name is Chibuzor Lasbrey Onumajuru. I am an aspiring software developer, focuing on front end development, with the ultimate goal of becoming a full stack developer someday soon. I am a computer science graduate with a few years experience in Information technology.
+                </p>
+                
+
+            
+
+<section>
+    <h2 data-testid="test-user-hobbies>Hobbies"></h2>
+    <ol class = 'horizontal-list'>
+        <l1>Hobbies: </l1>
+<l2>Reading.</l2>
+<l3>Networking and mentally stimulating conversations.</l3>
+<l4>Gaming and swimming.</l4>
+    </ol>
+</section>
+<section>
+    <h2 data-testid="test-user-hobbies">
+        </h2>
+        <ol class="= horizontal-list">
+            <l1>Dislikes: </l1>
+            <l2>Lies. </l2>
+            <l3>Improper commnunication. </l3>
+            <l4>Impatience.</l4>
+        </ol>
+    
+</section>
+<section class="center">
+            <ul data-testid="test-user-social-links" class = "horizontal-list" target="_blank" tabindex = "0" >
+        <li data-testid="test-user-social-facebook">
+            <a href="" class="fa fa-facebook"></a>
+        </li>
+        <li data-testid="test-user-social-twitter">
+            <a href="https://x.com/ChibuzorLasbrey"  target="_blank" class="fa fa-twitter" tabindex = "0" ></a>
+        </li>
+        <li data-testid="test-user-social-linkedin">
+            <a href="https://www.linkedin.com/in/chibuzor-lasbrey-onumajuru/" target="_blank" class="fa fa-linkedin" tabindex = "0" ></a>
+        </li>
+    </ul></section>
+<h3 class="center">Current Time: <span id="current-time"></span></h3>
+                <script>
+      function updateTime() {
+        const now = new Date(); // Creates a new Date object for the current time
+        const timeElement = document.getElementById('current-time'); // Gets the HTML element by its ID
+        timeElement.innerHTML = now.toLocaleTimeString(); // Sets the inner HTML to the formatted local time string
+      }
+
+      // Call the function initially to display the time immediately
+      updateTime();
+
+      // Update the time every second
+      setInterval(updateTime, 1000);
+    </script>
+        </div>
+        </div></article>
+    </body>
+</html>
